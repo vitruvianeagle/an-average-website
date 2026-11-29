@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T05:26:16Z",
+  "last_updated": "2026-11-29T04:29:47Z",
   "trending": [
     {
       "label": "Billboard #1",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Google Trending #1",
-      "value": "stephon castle",
+      "value": "alabama football schedule",
       "url": "https://trends.google.com/trending?geo=US"
     }
   ],
@@ -110,7 +110,7 @@
         },
         {
           "name": "Bitcoin Price",
-          "value": "$59,755.62",
+          "value": "$59,225.75",
           "source": "Blockchain.info",
           "url": "https://blockchain.info/ticker"
         },
