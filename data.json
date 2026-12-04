@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T22:44:34Z",
+  "last_updated": "2026-12-04T11:58:21Z",
   "trending": [
     {
       "label": "Billboard #1",
@@ -9,16 +9,16 @@
     {
       "label": "Box Office #1",
       "value": "The Hunger Games: Sunrise on the Reaping",
-      "url": "https://www.boxofficemojo.com/release/rl2490269697/?ref_=bo_wly_table_3"
+      "url": "https://www.boxofficemojo.com/release/rl2490269697/?ref_=bo_wly_table_2"
     },
     {
       "label": "Strongest Currency",
-      "value": "CLF (1 = $38.42)",
+      "value": "CLF (1 = $38.69)",
       "url": "https://www.xe.com/currency/clf/"
     },
     {
       "label": "Google Trending #1",
-      "value": "troy aikman",
+      "value": "clima",
       "url": "https://trends.google.com/trending?geo=US"
     }
   ],
@@ -110,7 +110,7 @@
         },
         {
           "name": "Bitcoin Price",
-          "value": "$53,855.47",
+          "value": "$51,026.26",
           "source": "Blockchain.info",
           "url": "https://blockchain.info/ticker"
         },
