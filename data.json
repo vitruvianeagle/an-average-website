@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T12:43:12Z",
+  "last_updated": "2026-12-12T12:54:26Z",
   "trending": [
     {
       "label": "Billboard #1",
@@ -13,12 +13,12 @@
     },
     {
       "label": "Strongest Currency",
-      "value": "CLF (1 = $38.59)",
+      "value": "CLF (1 = $38.16)",
       "url": "https://www.xe.com/currency/clf/"
     },
     {
       "label": "Google Trending #1",
-      "value": "cuba",
+      "value": "jessica lange",
       "url": "https://trends.google.com/trending?geo=US"
     }
   ],
@@ -110,7 +110,7 @@
         },
         {
           "name": "Bitcoin Price",
-          "value": "$46,697.91",
+          "value": "$47,699.39",
           "source": "Blockchain.info",
           "url": "https://blockchain.info/ticker"
         },
