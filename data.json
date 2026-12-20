@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T03:00:01Z",
+  "last_updated": "2026-12-20T02:45:51Z",
   "trending": [
     {
       "label": "Billboard #1",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Google Trending #1",
-      "value": "jordan rodgers",
+      "value": "clay matthews",
       "url": "https://trends.google.com/trending?geo=US"
     }
   ],
@@ -110,7 +110,7 @@
         },
         {
           "name": "Bitcoin Price",
-          "value": "$46,722.72",
+          "value": "$46,666.93",
           "source": "Blockchain.info",
           "url": "https://blockchain.info/ticker"
         },
